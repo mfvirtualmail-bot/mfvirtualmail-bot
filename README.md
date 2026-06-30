@@ -30,23 +30,31 @@ My approach is simple: if a job is being done by hand or living in a spreadsheet
 
 ---
 
-## 🧰 Tech I work with
+## 🧰 My stack — the honest version
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Chrome](https://img.shields.io/badge/Chrome%20Extensions-MV3-4285F4?logo=googlechrome&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+I'm not a trained programmer. I don't write most of this by hand — I build it with **Claude Code** (AI). Here's the truthful list of what I actually know how to code myself:
 
-**Languages:** TypeScript · JavaScript · SQL
-**Frameworks:** Next.js · React
-**Backend & data:** Supabase / PostgreSQL · REST APIs
-**Platforms:** Chrome Extensions (MV3) · Vercel
+| Technology | Do I know it myself? |
+|---|:---:|
+| JavaScript | ❌ |
+| TypeScript | ❌ |
+| Next.js | ❌ |
+| React | ❌ |
+| Supabase / PostgreSQL | ❌ |
+| SQL | ❌ |
+| Chrome Extensions (MV3) | ❌ |
+| HTML / CSS / Tailwind | ❌ |
+| Git | ❌ |
+| **Claude Code** 🤖 | ✅ |
 
-**Domain knowledge:** Belgian VAT & e-invoicing (Peppol) · distribution & inventory logistics · Hebrew / Yiddish text handling · halachic & regulatory constraints in software
+➡️ **Claude Code is the one I truly know.** I describe the problem clearly, and together we ship real, working software — fast.
+
+### What I *do* know
+The code I leave to the AI — but the problems are mine. The real knowledge I bring:
+- Belgian VAT & e-invoicing (Peppol)
+- Distribution & inventory logistics
+- Hebrew / Yiddish text & multilingual interfaces
+- Halachic & regulatory constraints in software
 
 ---
 
