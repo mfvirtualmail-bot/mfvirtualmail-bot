@@ -1,5 +1,3 @@
-# 👋
-
 ## 📌 Projects
 
 | Project | Description | Tech |
